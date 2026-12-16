@@ -29,6 +29,12 @@ data/index.json       自动生成的月份清单（不入库，勿手改）
 - 可选：`difficulty`、`tags`（字符串数组）、`hints`（字符串数组，页面上折叠显示）、
   `solution`（题解文件名，不含目录、`.md` 可省略）
 
+## 2026 年 11、12 月补录来源
+
+2026-11-01 至 2026-12-17 的 47 道补录题取自 [Yawn-Sean/Daily_CF_Problems](https://github.com/Yawn-Sean/Daily_CF_Problems/tree/main/daily_problems/2025)。其中 40 道取自相同月日的 `MM/MMDD/problems.md` 第一题。另有 7 天对应 2025 年题单休更的周日（11 月 2、9、16、23、30 日和 12 月 7、14 日），用各自前一天的第二题占位。
+
+比赛名和题名来自 Codeforces Gym。难度为原题单估分，并非 Codeforces 官方评分；标签按原仓库的 `categories/` 归类并统一为本站写法，中文提示根据原题单及题解整理。
+
 ## 发新题
 
 1. 打开**当月**文件；进入新的一个月就新建 `data/2026-11.json`（写 `[]` 起步即可）。

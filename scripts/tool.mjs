@@ -96,6 +96,7 @@ function check(live) {
     { name: "数据校验 + 生产构建", cmd: "npm run build" },
     { name: "打卡 / 排行榜 / CF 绑定逻辑测试（离线）", cmd: "node scripts/test-checkin.mjs" },
     { name: "随机性测试（离线）", cmd: "node scripts/test-cf-random.mjs" },
+    { name: "CF 每日补题测试（离线）", cmd: "node scripts/test-fill-cf-today.mjs" },
   ];
   if (live) {
     steps.push({ name: "随机性测试（联网 · 真实 Codeforces 题库）", cmd: "node scripts/test-cf-random.mjs --live" });

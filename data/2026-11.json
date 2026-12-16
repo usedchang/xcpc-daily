@@ -1,0 +1,272 @@
+[
+{
+  "date": "2026-11-01",
+  "source": "The 2025 ICPC South America - Brazil First Phase",
+  "title": "F. Frangolino ali na mesa",
+  "link": "https://codeforces.com/gym/106073/problem/F",
+  "difficulty": "1700",
+  "tags": ["probabilities"],
+  "hints": ["用期望的可加性，分别考虑每次「到达某个位置」对答案的贡献。"]
+},
+{
+  "date": "2026-11-02",
+  "source": "ICPC 2021-2022 NERC (NEERC), Southern and Volga Russia Qualifier",
+  "title": "G. Training Session",
+  "link": "https://codeforces.com/gym/104015/problem/G",
+  "difficulty": "2000",
+  "tags": ["count"],
+  "hints": ["试着用容斥原理计数：先算出所有选法，再考虑哪些需要扣掉。"]
+},
+{
+  "date": "2026-11-03",
+  "source": "2018 AICCSA Programming Contest",
+  "title": "B. Rectangles",
+  "link": "https://codeforces.com/gym/101968/problem/B",
+  "difficulty": "1700",
+  "tags": ["ad-hoc", "count"],
+  "hints": ["两个矩形的交集是什么形状？"]
+},
+{
+  "date": "2026-11-04",
+  "source": "Uttara University Inter-University Programming Contest 2025",
+  "title": "C. Binomial XOR",
+  "link": "https://codeforces.com/gym/105973/problem/C",
+  "difficulty": "1700",
+  "tags": ["bitmasks", "ad-hoc"],
+  "hints": ["试着交换计算顺序。"]
+},
+{
+  "date": "2026-11-05",
+  "source": "MEPhI Spring Cup 2025",
+  "title": "C. Bumpy Array",
+  "link": "https://codeforces.com/gym/105934/problem/C",
+  "difficulty": "1600",
+  "tags": ["greedy"],
+  "hints": ["把可能的数组分成两类考虑。"]
+},
+{
+  "date": "2026-11-06",
+  "source": "Combinatorics Contest - Brazilian ICPC Summer School 2025",
+  "title": "B. Modular Arithmetic",
+  "link": "https://codeforces.com/gym/105669/problem/B",
+  "difficulty": "1500",
+  "tags": ["number theory"],
+  "hints": ["能否把两个数都变小，同时保持问题等价？"]
+},
+{
+  "date": "2026-11-07",
+  "source": "XIII UnB Contest Mirror",
+  "title": "D. Djqifs Tijgu",
+  "link": "https://codeforces.com/gym/106159/problem/D",
+  "difficulty": "1700",
+  "tags": ["strings"],
+  "hints": ["操作前后，哪些量始终不变？"]
+},
+{
+  "date": "2026-11-08",
+  "source": "Final round of the X Vologda Regional Informatics Olympiad for the Governors Prize 2025, grades 9-10",
+  "title": "3. First Number",
+  "link": "https://codeforces.com/gym/106174/problem/3",
+  "difficulty": "1600",
+  "tags": ["binary search", "count"],
+  "hints": ["一个数变大时，它的位数不会减少。能否利用这个单调性？"]
+},
+{
+  "date": "2026-11-09",
+  "source": "Swiss Subregional 2025-2026",
+  "title": "A. Rainbow",
+  "link": "https://codeforces.com/gym/106170/problem/A",
+  "difficulty": "2100",
+  "tags": ["constructive", "trees"],
+  "hints": ["先找出答案的下界，再考虑如何构造才能达到这个下界。"]
+},
+{
+  "date": "2026-11-10",
+  "source": "ICPC India Online Prelims (2025 - 2026)",
+  "title": "C. XOR LCM",
+  "link": "https://codeforces.com/gym/106179/problem/C",
+  "difficulty": "1200",
+  "tags": ["bitmasks", "constructive"],
+  "hints": ["想一想，怎样构造才能让结果更容易计算？"]
+},
+{
+  "date": "2026-11-11",
+  "source": "TheForces Round #45 (DIV3-Forces2)",
+  "title": "F. Bamboozle",
+  "link": "https://codeforces.com/gym/106177/problem/F",
+  "difficulty": "1700",
+  "tags": ["bitmasks", "ad-hoc", "count"],
+  "hints": ["先算几个小例子，观察 $f(x)$ 的规律。"]
+},
+{
+  "date": "2026-11-12",
+  "source": "XXII Spain Olympiad in Informatics, Online Qualifier 2",
+  "title": "B. The Very Difficult Exam",
+  "link": "https://codeforces.com/gym/105478/problem/B",
+  "difficulty": "1400",
+  "tags": ["ad-hoc", "games"],
+  "hints": ["把每一段连续的问号单独拿出来考虑。"]
+},
+{
+  "date": "2026-11-13",
+  "source": "2023 ICPC Columbia University Local Contest",
+  "title": "F. Subset AND",
+  "link": "https://codeforces.com/gym/104671/problem/F",
+  "difficulty": "1600",
+  "tags": ["bitmasks", "data structures"],
+  "hints": ["哪些元素会影响答案？它们各自贡献了多少？"]
+},
+{
+  "date": "2026-11-14",
+  "source": "UTPC x WiCS Contest 11-12-2025",
+  "title": "G. Ancient History",
+  "link": "https://codeforces.com/gym/106188/problem/G",
+  "difficulty": "1700",
+  "tags": ["dp"],
+  "hints": ["试着枚举最长的边。"]
+},
+{
+  "date": "2026-11-15",
+  "source": "ICPC Central Russia Regional Contest, 2025",
+  "title": "J. Dunno and the cubes",
+  "link": "https://codeforces.com/gym/106189/problem/J",
+  "difficulty": "1700",
+  "tags": ["dp"],
+  "hints": ["只看最终配对消去的方块。它们按原顺序组成的子序列有什么特点？"]
+},
+{
+  "date": "2026-11-16",
+  "source": "ICPC Central Russia Regional Contest, 2025",
+  "title": "I. Agronomist",
+  "link": "https://codeforces.com/gym/106189/problem/I",
+  "difficulty": "1900",
+  "tags": ["constructive", "number theory"],
+  "hints": ["固定一种步长后，可以到达很多位置。能否用更简单的方式描述这些位置？"]
+},
+{
+  "date": "2026-11-17",
+  "source": "MEPhI Аutumn Cup 2025",
+  "title": "E. Leaf",
+  "link": "https://codeforces.com/gym/106191/problem/E",
+  "difficulty": "1700",
+  "tags": ["ad-hoc", "graphs"],
+  "hints": ["先考虑 $S=T$ 的情况。"]
+},
+{
+  "date": "2026-11-18",
+  "source": "OCPC 2024 Summer, Day 5: OCPC Potluck Contest 2",
+  "title": "G. Get Mex Range Add Linear",
+  "link": "https://codeforces.com/gym/105698/problem/G",
+  "difficulty": "1800",
+  "tags": ["ad-hoc", "data structures"],
+  "hints": ["如果想让位置 $i$ 的答案大于 $x$，应该执行哪些操作？"]
+},
+{
+  "date": "2026-11-19",
+  "source": "The 2025 Aleppo Collegiate programming contest",
+  "title": "D. Master of the Arena",
+  "link": "https://codeforces.com/gym/106007/problem/D",
+  "difficulty": "1600",
+  "tags": ["constructive", "graphs"],
+  "hints": ["把每场比赛的胜者和负者连一条边，试着把这些边看成一棵树。"]
+},
+{
+  "date": "2026-11-20",
+  "source": "SashaT9 Contest 1",
+  "title": "E. LIS Maximization",
+  "link": "https://codeforces.com/gym/104536/problem/E",
+  "difficulty": "1600",
+  "tags": ["ad-hoc"],
+  "hints": ["如果只考虑最长上升子序列，问题就变成了选择往里面加入哪个元素。"]
+},
+{
+  "date": "2026-11-21",
+  "source": "XXVII Spain Olympiad in Informatics, Day 1",
+  "title": "D. Segedinense",
+  "link": "https://codeforces.com/gym/104604/problem/D",
+  "difficulty": "1600",
+  "tags": ["ad-hoc", "number theory"],
+  "hints": ["换个角度，把 $V$ 的因子写成 $V/x$。"]
+},
+{
+  "date": "2026-11-22",
+  "source": "SCPC Teens 2025",
+  "title": "B. CoCo Count",
+  "link": "https://codeforces.com/gym/106107/problem/B",
+  "difficulty": "1700",
+  "tags": ["data structures"],
+  "hints": ["枚举右端点 $r$ 时，左端点需要满足什么条件？"]
+},
+{
+  "date": "2026-11-23",
+  "source": "Rutgers University Programming Contest Fall 2024",
+  "title": "I. Domino Swap",
+  "link": "https://codeforces.com/gym/105712/problem/I",
+  "difficulty": "2300",
+  "tags": ["ad-hoc", "constructive"],
+  "hints": ["换一种方式表示局面，试着把问题转化为将若干黑块移到目标位置。"]
+},
+{
+  "date": "2026-11-24",
+  "source": "Rutgers University Programming Contest Fall 2024",
+  "title": "B. Card Pairs",
+  "link": "https://codeforces.com/gym/105712/problem/B",
+  "difficulty": "1700",
+  "tags": ["ad-hoc", "constructive"],
+  "hints": ["先找答案的上界，再想想达到上界需要满足什么条件。"]
+},
+{
+  "date": "2026-11-25",
+  "source": "Game of Coders 4 - Over the Garden Wall",
+  "title": "K. Roads of the Goose",
+  "link": "https://codeforces.com/gym/106015/problem/K",
+  "difficulty": "2000",
+  "tags": ["graphs", "greedy", "trees"],
+  "hints": ["目标树应该是什么样的？如何判断它是否满足条件？"]
+},
+{
+  "date": "2026-11-26",
+  "source": "Rutgers University Programming Contest Fall 2025 - Open Division",
+  "title": "L. Not a Magic Square",
+  "link": "https://codeforces.com/gym/106197/problem/L",
+  "difficulty": "1700",
+  "tags": ["constructive"],
+  "hints": ["试着用两组数，分别给行和列赋值。"]
+},
+{
+  "date": "2026-11-27",
+  "source": "Rutgers University Programming Contest Fall 2025 - Open Division",
+  "title": "C. Divisor Lattice",
+  "link": "https://codeforces.com/gym/106197/problem/C",
+  "difficulty": "1800",
+  "tags": ["ad-hoc", "number theory"],
+  "hints": ["先找到 $1$，再一轮一轮地删去数字。"]
+},
+{
+  "date": "2026-11-28",
+  "source": "Robbing Balloons 2.0 Qualifications",
+  "title": "B. Ahmad and Pairs Syndrome",
+  "link": "https://codeforces.com/gym/105314/problem/B",
+  "difficulty": "1500",
+  "tags": ["binary search", "data structures", "sortings", "two pointers"],
+  "hints": ["先确定分界点。找到它以后，还需要统计什么？"]
+},
+{
+  "date": "2026-11-29",
+  "source": "2025 ICPC Universidad Nacional de Colombia Programming Contest",
+  "title": "C. Aboreo Warehouse",
+  "link": "https://codeforces.com/gym/106017/problem/C",
+  "difficulty": "1700",
+  "tags": ["ad-hoc", "data structures", "number theory"],
+  "hints": ["可能的答案很少。能否逐个判断，确定哪一个才是最终答案？"]
+},
+{
+  "date": "2026-11-30",
+  "source": "Adam Gąsienica‑Samek Contest 1",
+  "title": "J. Joining Arrays",
+  "link": "https://codeforces.com/gym/104479/problem/J",
+  "difficulty": "2000",
+  "tags": ["dp", "greedy"],
+  "hints": ["先构造一个可行方案，再想想按什么顺序统计所有方案。"]
+}
+]

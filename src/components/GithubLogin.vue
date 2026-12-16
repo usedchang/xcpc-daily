@@ -32,6 +32,7 @@ const {
   logout,
 } = useGithubAuth();
 
+const secureContext = window.isSecureContext;
 const oauthReady = hasGithubOAuth();
 const showPat = ref(false);
 const pat = ref("");
@@ -121,6 +122,9 @@ watch(viewer, (value) => {
     </div>
 
     <!-- 未登录 -->
+    <div v-else-if="!secureContext" class="ck-login-idle">
+      <span class="muted">当前为 HTTP 预览，打卡仅保存在本机。请通过 HTTPS 登录同步。</span>
+    </div>
     <div v-else class="ck-login-idle">
       <template v-if="loginPhase === 'waiting' && device">
         <div class="ck-device">

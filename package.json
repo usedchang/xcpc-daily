@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "auth:proxy": "node scripts/oauth-proxy.mjs",
     "data:index": "node scripts/data-index.mjs",
+    "daily:cf": "node scripts/fill-cf-today.mjs",
     "check": "node scripts/tool.mjs check",
     "check:live": "node scripts/tool.mjs check live",
     "test:checkin": "node scripts/test-checkin.mjs",

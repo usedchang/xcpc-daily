@@ -1,0 +1,155 @@
+[
+{
+  "date": "2026-12-01",
+  "source": "2024 Aleppo Collegiate Programming Contest",
+  "title": "A. Rajaee in the Kitchen",
+  "link": "https://codeforces.com/gym/105316/problem/A",
+  "difficulty": "1500",
+  "tags": ["dp", "count", "two pointers"],
+  "hints": ["考虑动态规划。能转移到当前状态的前驱构成一个连续区间。"]
+},
+{
+  "date": "2026-12-02",
+  "source": "2024 Aleppo Collegiate Programming Contest",
+  "title": "H. One Punch MEX",
+  "link": "https://codeforces.com/gym/105316/problem/H",
+  "difficulty": "1600",
+  "tags": ["probabilities"],
+  "hints": ["先明确要求的量，再分别考虑每个位置的贡献。"]
+},
+{
+  "date": "2026-12-03",
+  "source": "Uzbekistan IOI 2024 Team Selection Test. Day 2.",
+  "title": "B. Soccer",
+  "link": "https://codeforces.com/gym/105187/problem/B",
+  "difficulty": "1700",
+  "tags": ["data structures"],
+  "hints": ["一场比赛会怎样影响两名球员与其他人的相对排名？对球员 $i$，只需求出至少有多少人得分比他高。"]
+},
+{
+  "date": "2026-12-04",
+  "source": "International Odoo Programming Contest 2024",
+  "title": "E. POS Kiosk",
+  "link": "https://codeforces.com/gym/105056/problem/E",
+  "difficulty": "1700",
+  "tags": ["data structures"],
+  "hints": ["把计算过程展开，看看最终要求的到底是什么量。"]
+},
+{
+  "date": "2026-12-05",
+  "source": "Lexington Informatics Tournament (LIT) 2023",
+  "title": "F. Love at Cafe Liebe (Easy Version)",
+  "link": "https://codeforces.com/gym/104511/problem/F",
+  "difficulty": "1800",
+  "tags": ["graphs"],
+  "hints": ["把每种能直接获得的咖啡的单位成本设为 $1$，再求合成第 $1$ 种咖啡的最低成本。"]
+},
+{
+  "date": "2026-12-06",
+  "source": "2025 GUC Winter Camp",
+  "title": "G. Journey Around The World",
+  "link": "https://codeforces.com/gym/106241/problem/G",
+  "difficulty": "1800",
+  "tags": ["dp"],
+  "hints": ["不同的状态只有几种。它们之间可以怎样转移？"]
+},
+{
+  "date": "2026-12-07",
+  "source": "2025 GUC Winter Camp",
+  "title": "F. GCD <-> LCM",
+  "link": "https://codeforces.com/gym/106241/problem/F",
+  "difficulty": "2000",
+  "tags": ["count", "number theory"],
+  "hints": ["想一想，怎样分类才能让每种合法情况恰好被统计一次？"]
+},
+{
+  "date": "2026-12-08",
+  "source": "ICPC Central Russia Regional Contest, 2024",
+  "title": "C. Unsuccessful pseudo-random",
+  "link": "https://codeforces.com/gym/106035/problem/C",
+  "difficulty": "1800",
+  "tags": ["bitmasks", "brute force"],
+  "hints": ["在二进制下逐位考虑答案。"]
+},
+{
+  "date": "2026-12-09",
+  "source": "2025 USP Try-outs",
+  "title": "L. Game of Life",
+  "link": "https://codeforces.com/gym/106039/problem/L",
+  "difficulty": "1800",
+  "tags": ["dp"],
+  "hints": ["试着把状态转移写成线性关系。"]
+},
+{
+  "date": "2026-12-10",
+  "source": "IUT Intra University Programming Contest 2025",
+  "title": "D. Disruptor's Incapacitated Capacitor",
+  "link": "https://codeforces.com/gym/106045/problem/D",
+  "difficulty": "1600",
+  "tags": ["geometry"],
+  "hints": ["只看一根弦，把它两端的位移分解成平行和垂直于圆所在平面的两个分量。"]
+},
+{
+  "date": "2026-12-11",
+  "source": "PPSC 2025",
+  "title": "F. Modular Madness",
+  "link": "https://codeforces.com/gym/105863/problem/F",
+  "difficulty": "1900",
+  "tags": ["ad-hoc", "data structures"],
+  "hints": ["一连串取模操作中，真正让数值变小的操作有多少次？"]
+},
+{
+  "date": "2026-12-12",
+  "source": "UTPC x WiCS Contest 3-12-25 (UT Internal)",
+  "title": "D. Florescent Constellations",
+  "link": "https://codeforces.com/gym/105780/problem/D",
+  "difficulty": "1600",
+  "tags": ["count", "graphs"],
+  "hints": ["列出所有可能的情况，数量并不多。"]
+},
+{
+  "date": "2026-12-13",
+  "source": "TeamsCode Summer 2024 Advanced Division",
+  "title": "C. Monkey Math Tree",
+  "link": "https://codeforces.com/gym/105284/problem/C",
+  "difficulty": "1700",
+  "tags": ["graphs", "probabilities"],
+  "hints": ["图中没有环时，连通块数、点数和边数之间有什么关系？"]
+},
+{
+  "date": "2026-12-14",
+  "source": "TeamsCode Summer 2024 Advanced Division",
+  "title": "J. Grid Product",
+  "link": "https://codeforces.com/gym/105284/problem/J",
+  "difficulty": "2700",
+  "tags": ["dp", "bitmasks", "count"],
+  "hints": ["先把 $F(A)$ 写成一个更简单问题的答案。再对其中的每一项，统计有多少种网格能产生这一项。"]
+},
+{
+  "date": "2026-12-15",
+  "source": "2025 SiChuan University for new student",
+  "title": "A. 树，排列，期望",
+  "link": "https://codeforces.com/gym/106260/problem/A",
+  "difficulty": "1500",
+  "tags": ["probabilities", "trees"],
+  "hints": ["单独考虑节点 $u$ 对期望的贡献。"]
+},
+{
+  "date": "2026-12-16",
+  "source": "Spring Lyceum Second school olympiad in informatics 2025",
+  "title": "E. RADiant queries",
+  "link": "https://codeforces.com/gym/105874/problem/E",
+  "difficulty": "1900",
+  "tags": ["data structures", "number theory"],
+  "hints": ["固定左端点 $l$，哪些位置会影响答案？"]
+},
+{
+  "date": "2026-12-17",
+  "source": "CodEMI 2025",
+  "title": "F. Classroom",
+  "link": "https://codeforces.com/gym/105845/problem/F",
+  "difficulty": "1800",
+  "tags": ["dp", "number theory"],
+  "hints": ["用前缀长度和段数做计数 DP。加入新的一段时，两个前缀和要满足什么同余关系？"]
+}
+]

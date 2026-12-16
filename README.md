@@ -40,7 +40,7 @@ npm run check:live      # 等价于 xcpc.bat check live
 ```
 
 全量检查会按顺序跑：`npm run build`（顺带校验 `data/` 里的每个字段）、
-57 项打卡/排行榜/CF 绑定/代理逻辑测试、42 项随机性测试、以及 `dist/` 关键产物的存在性；任何一项失败就以退出码 1 结束，
+57 项打卡/排行榜/CF 绑定/代理逻辑测试、42 项随机性测试、CF 每日补题测试、以及 `dist/` 关键产物的存在性；任何一项失败就以退出码 1 结束，
 方便接在别的脚本或 CI 后面。
 
 > **`xcpc.bat` 为什么这么短、而且全是英文注释**：`cmd.exe` 是按**控制台代码页**
@@ -88,6 +88,7 @@ src/                     页面源码（Vue 3）
   utils/scroll.js         页内滚动 + prefers-reduced-motion
 scripts/                 构建辅助脚本 + 本地工具 + 测试
   data-index.mjs           校验数据、生成月份清单、构建收尾
+  fill-cf-today.mjs        从 Codeforces 随机补当天的空缺
   tool.mjs                 xcpc.bat 的本体：菜单 / dev / 全量检查
   oauth-proxy.mjs          本地 OAuth 代理（npm run auth:proxy）
   test-checkin.mjs         打卡 / 排行榜 / CF 绑定 / 代理 CORS 逻辑测试（见下文）
@@ -110,6 +111,17 @@ npm run data:index
 > `solutions/<年-月>/*.md` 拷进产物目录，并给产物 `index.html` 的入口资源打上内容版本号。
 
 ## 每天发题
+
+当天还没选题时，可以在仓库根目录运行：
+
+```powershell
+npm run daily:cf              # 按北京时间补今天的题，已有题目则直接跳过
+npm run daily:cf -- --dry-run # 只预览一次随机结果，不改文件；今天已有题也能预览
+```
+
+脚本从 Codeforces 官方 API 随机抽取 **1500–2100 分（含两端）** 的题，排除未评级、带 `*special` 标签及本站已收录的 CF 题。写入时按日期排序，自动创建缺少的月文件并刷新 `data/index.json`。每次运行独立抽取，预览不会锁定下一次的结果。脚本只修改本地数据，不会定时运行或自动推送。
+
+也可以手动选题：
 
 1. 打开**当月**的数据文件（例如 2026 年 10 月 4 日 → `data/2026-10.json`），在数组末尾加一条：
 
