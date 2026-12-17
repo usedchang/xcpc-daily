@@ -112,14 +112,20 @@ npm run data:index
 
 ## 每天发题
 
-当天还没选题时，可以在仓库根目录运行：
+`.github/workflows/daily-cf.yml` 合入 `main` 后，GitHub Actions 每天按北京时间 **00:07** 补题，**00:37** 再检查一次（UTC 16:07、16:37，实际启动可能延迟）。已有当天题目就跳过，不覆盖手动选题，也不重复提交或部署。提前选好题时，记得在凌晨前推送到 `main`。
+
+有新题时，机器人只提交 `data/YYYY-MM.json` 到 `main`，再直接调用 `deploy.yml` 从最新的 `main` 构建并发布到 GitHub Pages。使用内置 `GITHUB_TOKEN`，不用配置个人令牌；分支规则需允许机器人推送。下次在本地改题前先 `git pull --ff-only` 同步。
+
+可在 **Actions → 每日自动补题** 查看日志，或用 **Run workflow** 在 `main` 上补跑。如果题目已提交但发布失败，单独重跑 **Deploy to GitHub Pages** 即可。
+
+想在本地手动补题或预览时，可以在仓库根目录运行：
 
 ```powershell
 npm run daily:cf              # 按北京时间补今天的题，已有题目则直接跳过
 npm run daily:cf -- --dry-run # 只预览一次随机结果，不改文件；今天已有题也能预览
 ```
 
-脚本从 Codeforces 官方 API 随机抽取 **1500–2100 分（含两端）** 的题，排除未评级、带 `*special` 标签及本站已收录的 CF 题。写入时按日期排序，自动创建缺少的月文件并刷新 `data/index.json`。每次运行独立抽取，预览不会锁定下一次的结果。脚本只修改本地数据，不会定时运行或自动推送。
+脚本从 Codeforces 官方 API 随机抽取 **1500–2100 分（含两端）** 的题，排除未评级、带 `*special` 标签及本站已收录的 CF 题。写入时按日期排序，自动创建缺少的月文件并刷新 `data/index.json`。每次运行独立抽取，预览不会锁定下一次的结果。本地运行脚本不会自动推送。
 
 也可以手动选题：
 
@@ -506,7 +512,7 @@ npm run test:cf-random:live    # 额外拉一次真实 CF 题库做验收
 
 ## 部署
 
-仓库 **Settings → Pages → Source** 选择 **GitHub Actions**（已配置好 `.github/workflows/deploy.yml`，之后只靠 push 自动部署）。
+仓库 **Settings → Pages → Source** 选择 **GitHub Actions**。手动推送到 `main` 和定时补题成功后都会通过 `.github/workflows/deploy.yml` 自动部署。
 
 如果启用了 GitHub 登录，还要在 **Settings → Secrets and variables → Actions → Variables**
 里配置 `VITE_GITHUB_CLIENT_ID` 和 `VITE_GITHUB_AUTH_PROXY`（见「GitHub 登录与每日打卡」）；
