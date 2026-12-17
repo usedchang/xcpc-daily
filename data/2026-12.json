@@ -151,5 +151,13 @@
   "difficulty": "1800",
   "tags": ["dp", "number theory"],
   "hints": ["用前缀长度和段数做计数 DP。加入新的一段时，两个前缀和要满足什么同余关系？"]
+},
+{
+  "date": "2026-12-18",
+  "source": "Codeforces 464A",
+  "title": "A. No to Palindromes!",
+  "link": "https://codeforces.com/problemset/problem/464/A",
+  "difficulty": "1700",
+  "tags": ["greedy", "strings"]
 }
 ]
