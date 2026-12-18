@@ -159,5 +159,13 @@
   "link": "https://codeforces.com/problemset/problem/464/A",
   "difficulty": "1700",
   "tags": ["greedy", "strings"]
+},
+{
+  "date": "2026-12-19",
+  "source": "Codeforces 1344B",
+  "title": "B. Monopole Magnets",
+  "link": "https://codeforces.com/problemset/problem/1344/B",
+  "difficulty": "2000",
+  "tags": ["constructive algorithms", "dfs and similar", "dsu", "graphs"]
 }
 ]
