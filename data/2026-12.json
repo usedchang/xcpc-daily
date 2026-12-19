@@ -167,5 +167,13 @@
   "link": "https://codeforces.com/problemset/problem/1344/B",
   "difficulty": "2000",
   "tags": ["constructive algorithms", "dfs and similar", "dsu", "graphs"]
+},
+{
+  "date": "2026-12-20",
+  "source": "Codeforces 988D",
+  "title": "D. Points and Powers of Two",
+  "link": "https://codeforces.com/problemset/problem/988/D",
+  "difficulty": "1800",
+  "tags": ["brute force", "math"]
 }
 ]
