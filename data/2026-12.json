@@ -175,5 +175,13 @@
   "link": "https://codeforces.com/problemset/problem/988/D",
   "difficulty": "1800",
   "tags": ["brute force", "math"]
+},
+{
+  "date": "2026-12-21",
+  "source": "Codeforces 475C",
+  "title": "C. Kamal-ol-molk's Painting",
+  "link": "https://codeforces.com/problemset/problem/475/C",
+  "difficulty": "2100",
+  "tags": ["brute force", "constructive algorithms", "greedy"]
 }
 ]
