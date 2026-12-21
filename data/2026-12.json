@@ -183,5 +183,13 @@
   "link": "https://codeforces.com/problemset/problem/475/C",
   "difficulty": "2100",
   "tags": ["brute force", "constructive algorithms", "greedy"]
+},
+{
+  "date": "2026-12-22",
+  "source": "Codeforces 2127E",
+  "title": "E. Ancient Tree",
+  "link": "https://codeforces.com/problemset/problem/2127/E",
+  "difficulty": "2100",
+  "tags": ["constructive algorithms", "data structures", "dfs and similar", "dsu", "greedy", "trees"]
 }
 ]
