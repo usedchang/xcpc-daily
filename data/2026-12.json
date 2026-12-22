@@ -191,5 +191,13 @@
   "link": "https://codeforces.com/problemset/problem/2127/E",
   "difficulty": "2100",
   "tags": ["constructive algorithms", "data structures", "dfs and similar", "dsu", "greedy", "trees"]
+},
+{
+  "date": "2026-12-23",
+  "source": "Codeforces 1363C",
+  "title": "C. Game On Leaves",
+  "link": "https://codeforces.com/problemset/problem/1363/C",
+  "difficulty": "1600",
+  "tags": ["games", "trees"]
 }
 ]
