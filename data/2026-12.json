@@ -199,5 +199,13 @@
   "link": "https://codeforces.com/problemset/problem/1363/C",
   "difficulty": "1600",
   "tags": ["games", "trees"]
+},
+{
+  "date": "2026-12-24",
+  "source": "Codeforces 91B",
+  "title": "B. Queue",
+  "link": "https://codeforces.com/problemset/problem/91/B",
+  "difficulty": "1500",
+  "tags": ["binary search", "data structures"]
 }
 ]
