@@ -207,5 +207,13 @@
   "link": "https://codeforces.com/problemset/problem/91/B",
   "difficulty": "1500",
   "tags": ["binary search", "data structures"]
+},
+{
+  "date": "2026-12-25",
+  "source": "Codeforces 263C",
+  "title": "C. Circle of Numbers",
+  "link": "https://codeforces.com/problemset/problem/263/C",
+  "difficulty": "2000",
+  "tags": ["brute force", "dfs and similar", "implementation"]
 }
 ]
