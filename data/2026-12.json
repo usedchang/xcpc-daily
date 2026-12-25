@@ -215,5 +215,13 @@
   "link": "https://codeforces.com/problemset/problem/263/C",
   "difficulty": "2000",
   "tags": ["brute force", "dfs and similar", "implementation"]
+},
+{
+  "date": "2026-12-26",
+  "source": "Codeforces 747E",
+  "title": "E. Comments",
+  "link": "https://codeforces.com/problemset/problem/747/E",
+  "difficulty": "1700",
+  "tags": ["dfs and similar", "expression parsing", "implementation", "strings"]
 }
 ]
