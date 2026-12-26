@@ -223,5 +223,13 @@
   "link": "https://codeforces.com/problemset/problem/747/E",
   "difficulty": "1700",
   "tags": ["dfs and similar", "expression parsing", "implementation", "strings"]
+},
+{
+  "date": "2026-12-27",
+  "source": "Codeforces 910B",
+  "title": "B. Door Frames",
+  "link": "https://codeforces.com/problemset/problem/910/B",
+  "difficulty": "1600",
+  "tags": ["greedy", "implementation"]
 }
 ]
