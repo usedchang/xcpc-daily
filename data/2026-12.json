@@ -231,5 +231,13 @@
   "link": "https://codeforces.com/problemset/problem/910/B",
   "difficulty": "1600",
   "tags": ["greedy", "implementation"]
+},
+{
+  "date": "2026-12-28",
+  "source": "Codeforces 1186D",
+  "title": "D. Vus the Cossack and Numbers",
+  "link": "https://codeforces.com/problemset/problem/1186/D",
+  "difficulty": "1500",
+  "tags": ["constructive algorithms", "greedy", "math"]
 }
 ]
