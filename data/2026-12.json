@@ -247,5 +247,13 @@
   "link": "https://codeforces.com/problemset/problem/846/F",
   "difficulty": "1800",
   "tags": ["data structures", "math", "probabilities", "two pointers"]
+},
+{
+  "date": "2026-12-30",
+  "source": "Codeforces 268C",
+  "title": "C. Beautiful Sets of Points",
+  "link": "https://codeforces.com/problemset/problem/268/C",
+  "difficulty": "1500",
+  "tags": ["constructive algorithms", "implementation"]
 }
 ]
