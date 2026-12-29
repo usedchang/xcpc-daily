@@ -239,5 +239,13 @@
   "link": "https://codeforces.com/problemset/problem/1186/D",
   "difficulty": "1500",
   "tags": ["constructive algorithms", "greedy", "math"]
+},
+{
+  "date": "2026-12-29",
+  "source": "Codeforces 846F",
+  "title": "F. Random Query",
+  "link": "https://codeforces.com/problemset/problem/846/F",
+  "difficulty": "1800",
+  "tags": ["data structures", "math", "probabilities", "two pointers"]
 }
 ]
