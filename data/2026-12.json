@@ -255,5 +255,13 @@
   "link": "https://codeforces.com/problemset/problem/268/C",
   "difficulty": "1500",
   "tags": ["constructive algorithms", "implementation"]
+},
+{
+  "date": "2026-12-31",
+  "source": "Codeforces 177D2",
+  "title": "D2. Encrypting Messages",
+  "link": "https://codeforces.com/problemset/problem/177/D2",
+  "difficulty": "1500",
+  "tags": ["data structures"]
 }
 ]
