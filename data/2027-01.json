@@ -1,0 +1,10 @@
+[
+{
+  "date": "2027-01-01",
+  "source": "Codeforces 2041D",
+  "title": "D. Drunken Maze",
+  "link": "https://codeforces.com/problemset/problem/2041/D",
+  "difficulty": "1700",
+  "tags": ["brute force", "dfs and similar", "graphs", "shortest paths"]
+}
+]
